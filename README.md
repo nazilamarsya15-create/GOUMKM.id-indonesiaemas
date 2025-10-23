@@ -1,0 +1,1 @@
+# GOUMKM.id-indonesiaemas
